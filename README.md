@@ -384,51 +384,6 @@ Error retrieving price for BTCUSDC: 451 Client Error
 
 ---
 
-## 🚀 Next Improvements
-
-Planned features:
-
-- [ ] Price alerts via email or Telegram
-- [ ] Historical charts in Google Sheets
-- [ ] Notifications for sudden variations
-- [ ] Trend analysis and moving averages
-- [ ] Interactive web dashboard
-- [ ] Support for more exchanges
-- [ ] Automatic data backup
-- [ ] Custom alert system
-- [ ] REST API to query data
-- [ ] Discord/Slack integration
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! To contribute:
-
-1. Fork the project
-2. Create a branch for your feature (`git checkout -b feature/MyFeature`)
-3. Commit your changes (`git commit -m 'Add MyFeature'`)
-4. Push to the branch (`git push origin feature/MyFeature`)
-5. Open a Pull Request
-
----
-
-## 📄 License
-
-This project is under the MIT license. See the `LICENSE` file for details.
-
----
-
-## 📞 Support
-
-If you encounter problems or have questions:
-
-1. Check the [Troubleshooting](#-troubleshooting) section
-2. Open an [Issue](https://github.com/YOUR_USER/crypto-monitor/issues)
-3. Consult the [official Binance API documentation](https://binance-docs.github.io/apidocs/spot/en/)
-
----
-
 ## ⚠️ Legal Notice
 
 This project is for educational and monitoring purposes only. It does not constitute financial advice. Always do your own research before investing in cryptocurrencies.
